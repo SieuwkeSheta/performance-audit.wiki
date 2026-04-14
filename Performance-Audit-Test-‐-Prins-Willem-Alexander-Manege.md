@@ -54,3 +54,8 @@ Verschil met de Lighthouse test:
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/d6c722cc-cee1-4b1a-a20a-b5216cbb3f6f" />
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/613e0915-3e7a-4df4-97b2-42848895330b" />
+
+Verklaring performance problemen:
+- Op verschillende regels in de waterfall worden nieuwe 'network request' gedaan, bijvoorbeeld voor het opvragen van Fonts, daardoor duurt het opbouwen van de website langer. 
+- Het inladen van fotos duurt lang.
+- De uitvoerings tijd van JavaScript is gemiddeld lang.
