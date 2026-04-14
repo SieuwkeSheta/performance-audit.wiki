@@ -1,6 +1,6 @@
 # Performance Audit Test | [Prins Willem Alexander Manege](https://www.pwamanege.nl/)
 
-De tests zijn uitgevoerd in de browser ‘Chrome’ en in de incognitomodus.
+De tests zijn uitgevoerd in de browser ‘Chrome’ (versie 147.0.7727.56) en in de incognitomodus.
 
 ## Lighthouse Performance test
 ### Mobile test
